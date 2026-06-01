@@ -1,0 +1,225 @@
+(base) PS D:\Projects\香港Phd申请\FANG YULIN\元研究学习> python analysis_script_final.py
+n_pub 73
+n_exp 106
+n_es 357
+Strong estimate -0.23308323450298488 CI -0.3181220173583148 -0.14804445164765495 tau2 0.6109936808593434
+Human estimate 0.611257964219581 CI 0.551318197615427 0.671197730823735 tau2 0.2727692444912008
+AI estimate 0.30813346703175126 CI 0.18952371434689624 0.4267432197166063 tau2 1.2403440196219744
+Negative estimate 1.1143330776974716 CI 1.0343142147196962 1.194351940675247 tau2 0.519630943479019
+Strong tau2 0.6109936808593434 I2 95.6751889901477
+Human tau2 0.2727692444912008 I2 91.26907746960539
+AI tau2 1.2403440196219744 I2 97.69622896326992
+Negative tau2 0.519630943479019 I2 94.8816925336685
+Egger test Strong
+                            WLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.034
+Model:                            WLS   Adj. R-squared:                  0.031
+Method:                 Least Squares   F-statistic:                     9.692
+Date:                Fri, 29 May 2026   Prob (F-statistic):            0.00239
+Time:                        22:47:45   Log-Likelihood:                -557.28
+No. Observations:                 370   AIC:                             1119.
+Df Residuals:                     368   BIC:                             1126.
+Df Model:                           1                                         
+Covariance Type:              cluster                                         
+==============================================================================
+                 coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------
+const         -0.6488      0.128     -5.050      0.000      -0.901      -0.397
+x1             1.6807      0.540      3.113      0.002       0.623       2.739
+==============================================================================
+Omnibus:                       16.857   Durbin-Watson:                   1.064
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):               26.071
+Skew:                           0.327   Prob(JB):                     2.18e-06
+Kurtosis:                       4.124   Cond. No.                         11.7
+==============================================================================
+
+Notes:
+[1] Standard Errors are robust to cluster correlation (cluster)
+Rank test Strong
+Rank test (Kendall tau): 0.11563564468597376 p= 0.0008989692350955342
+Egger test Human
+                            WLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.107
+Model:                            WLS   Adj. R-squared:                  0.105
+Method:                 Least Squares   F-statistic:                     30.39
+Date:                Fri, 29 May 2026   Prob (F-statistic):           2.55e-07
+Time:                        22:47:45   Log-Likelihood:                -404.28
+No. Observations:                 370   AIC:                             812.6
+Df Residuals:                     368   BIC:                             820.4
+Df Model:                           1                                         
+Covariance Type:              cluster                                         
+==============================================================================
+                 coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------
+const          0.1235      0.096      1.290      0.197      -0.064       0.311
+x1             2.0906      0.379      5.512      0.000       1.347       2.834
+==============================================================================
+Omnibus:                       60.352   Durbin-Watson:                   1.012
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):              105.379
+Skew:                           0.937   Prob(JB):                     1.31e-23
+Kurtosis:                       4.822   Cond. No.                         12.0
+==============================================================================
+
+Notes:
+[1] Standard Errors are robust to cluster correlation (cluster)
+Rank test Human
+Rank test (Kendall tau): 0.23187471638689708 p= 2.7680603291975435e-11
+Egger test AI
+                            WLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.103
+Model:                            WLS   Adj. R-squared:                  0.100
+Method:                 Least Squares   F-statistic:                     20.94
+Date:                Fri, 29 May 2026   Prob (F-statistic):           1.31e-05
+Time:                        22:47:45   Log-Likelihood:                -688.63
+No. Observations:                 370   AIC:                             1381.
+Df Residuals:                     368   BIC:                             1389.
+Df Model:                           1                                         
+Covariance Type:              cluster                                         
+==============================================================================
+                 coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------
+const         -0.7878      0.159     -4.967      0.000      -1.099      -0.477
+x1             3.8244      0.836      4.576      0.000       2.186       5.463
+==============================================================================
+Omnibus:                       31.039   Durbin-Watson:                   0.976
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):               38.529
+Skew:                           0.666   Prob(JB):                     4.30e-09
+Kurtosis:                       3.851   Cond. No.                         10.9
+==============================================================================
+
+Notes:
+[1] Standard Errors are robust to cluster correlation (cluster)
+Rank test AI
+Rank test (Kendall tau): 0.20590540524654577 p= 3.3683428334299966e-09
+Egger test Negative
+                            WLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.245
+Model:                            WLS   Adj. R-squared:                  0.243
+Method:                 Least Squares   F-statistic:                     43.37
+Date:                Fri, 29 May 2026   Prob (F-statistic):           1.84e-09
+Time:                        22:47:45   Log-Likelihood:                -501.02
+No. Observations:                 370   AIC:                             1006.
+Df Residuals:                     368   BIC:                             1014.
+Df Model:                           1                                         
+Covariance Type:              cluster                                         
+==============================================================================
+                 coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------
+const          0.0724      0.107      0.675      0.500      -0.138       0.283
+x1             3.9611      0.601      6.586      0.000       2.782       5.140
+==============================================================================
+Omnibus:                       98.127   Durbin-Watson:                   0.992
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):              206.828
+Skew:                           1.377   Prob(JB):                     1.22e-45
+Kurtosis:                       5.415   Cond. No.                         11.1
+==============================================================================
+
+Notes:
+[1] Standard Errors are robust to cluster correlation (cluster)
+Rank test Negative
+Rank test (Kendall tau): 0.3532979308672042 p= 3.474856687889259e-24
+                            WLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.000
+Model:                            WLS   Adj. R-squared:                  0.000
+Method:                 Least Squares   F-statistic:                       nan
+Date:                Fri, 29 May 2026   Prob (F-statistic):                nan
+Time:                        22:47:45   Log-Likelihood:                -404.31
+No. Observations:                 370   AIC:                             810.6
+Df Residuals:                     369   BIC:                             814.5
+Df Model:                           0                                         
+Covariance Type:              cluster                                         
+==============================================================================
+                 coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------
+const          0.6113      0.078      7.869      0.000       0.459       0.763
+==============================================================================
+Omnibus:                       85.495   Durbin-Watson:                   1.077
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):              181.552
+Skew:                           1.192   Prob(JB):                     3.77e-40
+Kurtosis:                       5.468   Cond. No.                         1.00
+==============================================================================
+
+Notes:
+[1] Standard Errors are robust to cluster correlation (cluster)
+                            WLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.000
+Model:                            WLS   Adj. R-squared:                  0.000
+Method:                 Least Squares   F-statistic:                       nan
+Date:                Fri, 29 May 2026   Prob (F-statistic):                nan
+Time:                        22:47:45   Log-Likelihood:                -786.51
+No. Observations:                 370   AIC:                             1575.
+Df Residuals:                     369   BIC:                             1579.
+Df Model:                           0                                         
+Covariance Type:              cluster                                         
+==============================================================================
+                 coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------
+const          0.3081      0.195      1.583      0.113      -0.073       0.690
+==============================================================================
+Omnibus:                      121.502   Durbin-Watson:                   0.896
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):              398.816
+Skew:                           1.474   Prob(JB):                     2.50e-87
+Kurtosis:                       7.145   Cond. No.                         1.00
+==============================================================================
+
+Notes:
+[1] Standard Errors are robust to cluster correlation (cluster)
+                            WLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.000
+Model:                            WLS   Adj. R-squared:                  0.000
+Method:                 Least Squares   F-statistic:                       nan
+Date:                Fri, 29 May 2026   Prob (F-statistic):                nan
+Time:                        22:47:45   Log-Likelihood:                -576.16
+No. Observations:                 370   AIC:                             1154.
+Df Residuals:                     369   BIC:                             1158.
+Df Model:                           0                                         
+Covariance Type:              cluster                                         
+==============================================================================
+                 coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------
+const         -0.2331      0.102     -2.295      0.022      -0.432      -0.034
+==============================================================================
+Omnibus:                       25.761   Durbin-Watson:                   0.984
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):               83.773
+Skew:                           0.166   Prob(JB):                     6.44e-19
+Kurtosis:                       5.307   Cond. No.                         1.00
+==============================================================================
+
+Notes:
+[1] Standard Errors are robust to cluster correlation (cluster)
+                            WLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.000
+Model:                            WLS   Adj. R-squared:                  0.000
+Method:                 Least Squares   F-statistic:                       nan
+Date:                Fri, 29 May 2026   Prob (F-statistic):                nan
+Time:                        22:47:45   Log-Likelihood:                -649.55
+No. Observations:                 370   AIC:                             1301.
+Df Residuals:                     369   BIC:                             1305.
+Df Model:                           0                                         
+Covariance Type:              cluster                                         
+==============================================================================
+                 coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------
+const          1.1143      0.136      8.176      0.000       0.847       1.381
+==============================================================================
+Omnibus:                      227.106   Durbin-Watson:                   0.899
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):             1630.015
+Skew:                           2.613   Prob(JB):                         0.00
+Kurtosis:                      11.856   Cond. No.                         1.00
+==============================================================================
+
+Notes:
+[1] Standard Errors are robust to cluster correlation (cluster)
+Leave-one-out ES Strong -0.24416287026684372 -0.22381017210944745
+Leave-one-out ES Human 0.6013524642787853 0.6159328119151452
+Leave-one-out Exp Human 0.5882254231718756 0.6455540862421241
+Leave-one-out Exp AI 0.2356028621626148 0.34816812070822434
+Leave-one-out Exp Strong -0.25609393031269134 -0.20487050306272225

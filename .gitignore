@@ -1,0 +1,11 @@
+# Ignore PowerPoint files
+*.pptx
+
+# Ignore R session files
+.Rhistory
+*.Rhistory
+
+# Ignore R data files
+.RData
+*.RData
+*.rdata

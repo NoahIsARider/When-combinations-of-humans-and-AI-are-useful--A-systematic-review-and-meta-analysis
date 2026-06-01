@@ -1,0 +1,36 @@
+variable,stat,value,percent
+Baseline,AI,249.0,67.29729729729729
+Baseline,Human,121.0,32.7027027027027
+Comp_Type,Dependent Samples,206.0,55.67567567567567
+Comp_Type,Independent Samples,164.0,44.32432432432433
+AI_Expl_Incl,No,198.0,53.51351351351351
+AI_Expl_Incl,Yes,172.0,46.48648648648649
+AI_Conf_Incl,No,228.0,61.62162162162163
+AI_Conf_Incl,Yes,142.0,38.37837837837838
+Task_Type,Decide,336.0,90.81081081081082
+Task_Type,Create,34.0,9.18918918918919
+Task_Data_Cleaned,Image,164.0,44.32432432432433
+Task_Data_Cleaned,Text,96.0,25.945945945945947
+Task_Data_Cleaned,Multiple,78.0,21.08108108108108
+Task_Data_Cleaned,Numeric,24.0,6.486486486486487
+Task_Data_Cleaned,Video,8.0,2.1621621621621623
+Task_Output_Cleaned,Categoric,180.0,48.64864864864865
+Task_Output_Cleaned,Binary,132.0,35.67567567567568
+Task_Output_Cleaned,Open Response,34.0,9.18918918918919
+Task_Output_Cleaned,Numeric,24.0,6.486486486486487
+AI_Type_Cleaned,Deep,198.0,53.51351351351351
+AI_Type_Cleaned,Shallow,107.0,28.91891891891892
+AI_Type_Cleaned,Wizard of Oz,65.0,17.56756756756757
+Participant_Expert,No,269.0,72.70270270270271
+Participant_Expert,Yes,101.0,27.297297297297295
+Participant_Crowdworker,Yes,235.0,63.51351351351351
+Participant_Crowdworker,No,135.0,36.486486486486484
+Year,mean,2021.5189189189189,
+Year,sd,0.9854876051814707,
+Perf_Metric_Cleaned,Accuracy,315.0,85.13513513513513
+Perf_Metric_Cleaned,Error Rate,19.0,5.135135135135135
+Perf_Metric_Cleaned,Error,17.0,4.594594594594595
+Perf_Metric_Cleaned,Quality,12.0,3.2432432432432434
+Perf_Metric_Cleaned,Score,4.0,1.0810810810810811
+Perf_Metric_Cleaned,Other,2.0,0.5405405405405406
+Perf_Metric_Cleaned,Time,1.0,0.2702702702702703
